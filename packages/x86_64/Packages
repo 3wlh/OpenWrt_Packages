@@ -97,19 +97,18 @@ SHA256sum: 09f85dfdcd4680b31bca426f789d4ef1f5e011a1d216b4d8a17c10cc03dd6bfd
 Description:  LuCI Support for nikki
 
 Package: luci-app-openclash-ninja
-Version: 0.47.028
-Depends: libc, dnsmasq-full, bash, curl, ca-bundle, ip-full, ruby, ruby-yaml, ruby-json, ruby-zlib, ruby-digest, kmod-tun, unzip
-Source: feeds/base/luci-app-openclash-ninja/luci-app-openclash-ninja
+Version: 1.0.0-1
+Depends: dnsmasq-full, bash, curl, ca-bundle, ip-full, jsonfilter, ruby, ruby-yaml, kmod-tun, unzip
+Source: package/luci-app-openclash-ninja
 SourceName: luci-app-openclash-ninja
-Section: opt
-SourceDateEpoch: 1760891865
+Section: luci
 Maintainer: vernesong
 Architecture: all
-Installed-Size: 26951680
-Filename: luci-app-openclash-ninja_0.47.028_all.ipk
-Size: 9664311
-SHA256sum: 201a87eea298f2bd6d789cf5dee7a78b9a337320cec2c5ef2bdb853ffd934cbd
-Description:  A LuCI support for clash
+Installed-Size: 21505
+Filename: luci-app-openclash-ninja_1.0.0-1_all.ipk
+Size: 8024546
+SHA256sum: 196d129ad5d62f1a5736f7304bfcb5d9c242b66fefd671383dc583e5718ff953
+Description: A LuCI support for clash (Ninja edition: Ninja UA + mihomo-ninja core source)
 
 Package: luci-app-openlist2
 Version: 1.0.3-r1
